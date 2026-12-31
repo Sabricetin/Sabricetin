@@ -1,66 +1,12 @@
-# Hi, I'm Sabri 👋
+<h1 align="center">Hi 👋, I'm sabri</h1>
+<h2 align="start">İOS geliştirici olarak, takım çalışması ve liderlik yeteneklerimle projelerde fark yaratıyorum. Özveri ve disiplinle çalışarak, hedeflerime kararlılıkla ulaşıyorum. Analitik ve eleştirel düşünme yeteneklerim sayesinde, karmaşık problemleri yaratıcı çözümlerle aşabiliyorum. Sorunlarla başa çıkma kabiliyetim ve karar verme becerim, projelerin her aşamasında etkili ve verimli sonuçlar elde etmemi sağlıyor. Yaratıcı düşünce yapım, yenilikçi ve kullanıcı dostu uygulamalar geliştirmemi mümkün kılıyor. Kendimi sürekli geliştirerek, teknoloji dünyasında başarılı ve kalıcı bir kariyer inşa etmek için çalışıyorum.</h2>
 
-**Mobile developer (iOS & Flutter).** I build and ship my own apps, from the first screen to the store release. I'm also an iOS Developer at Nefarius Apps.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sabricetin&label=Profile%20views&color=0e75b6&style=flat" alt="sabricetin" /> </p>
 
-📱 Two of my apps are live on Google Play · 💼 Open to iOS and Flutter roles across Türkiye and remote
-
-[LinkedIn](https://www.linkedin.com/in/sabricetin) · [sabricetin.com](https://sabricetin.com)
-
----
-
-## Apps I've shipped
-
-### <img src="https://raw.githubusercontent.com/Sabricetin/privacy-policy/main/assets/icon.png" width="28" alt="" /> DreamVision
-
-Describe a dream by voice or text, pick a style, and get back an image or a short video.
-
-- Built the iOS app in SwiftUI and launched it on the App Store in April 2026, then rewrote it from scratch in Flutter for Android
-- Kept one Firebase backend for both platforms and documented its API contract
-- Built the credit system on Cloud Functions, so credits are checked on the server and not on the phone
-
-`Swift` `SwiftUI` `Flutter` `Firebase` `Cloud Functions` `fal.ai` `Gemini` `Adapty`
-
-**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.sabricetin.dreamvision)**
-
-### <img src="https://raw.githubusercontent.com/Sabricetin/bildirdim-web/main/apple-touch-icon.png" width="28" alt="" /> Bildirdim
-
-Bildirdim collects public-sector job postings in Türkiye from official sources, compares each requirement with your profile (KPSS exam score, degree, certificates, age), and tells you which ones you qualify for and why.
-
-- Built the Android app in Flutter
-- Built the server that collects postings from five official sources three times a day
-- Set up a GitHub Actions pipeline with build and test steps
-
-`Flutter` `Dart` `Supabase` `Firebase` `GitHub Actions`
-
-**[Get it on Google Play](https://play.google.com/store/apps/details?id=tr.com.bildirdim)** · [bildirdim.com.tr](https://bildirdim.com.tr) · [website source](https://github.com/Sabricetin/bildirdim-web)
-
-<p>
-  <img src="https://raw.githubusercontent.com/Sabricetin/bildirdim-web/main/ekran/1-ana.webp" width="200" alt="Bildirdim home screen" />
-  <img src="https://raw.githubusercontent.com/Sabricetin/bildirdim-web/main/ekran/2-uygun.webp" width="200" alt="Postings that match the user's profile" />
-  <img src="https://raw.githubusercontent.com/Sabricetin/bildirdim-web/main/ekran/4-sartlar.webp" width="200" alt="Requirement-by-requirement check" />
+<h2 align="left">Connect with me:</h2>
+<p align="left">
+<a href="https://www.linkedin.com/in/sabricetin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/sabricetin" height="30" width="60" /></a>
 </p>
 
-> The source code of both apps is private because they are live products. I can walk you through the architecture and code in an interview.
-
----
-
-## Code you can read
-
-| Project | What it shows |
-| --- | --- |
-| [Crypto-Tracker](https://github.com/Sabricetin/Crypto-Tracker) | SwiftUI and MVVM, live prices with Combine, portfolio stored in Core Data |
-| [Github-Follower](https://github.com/Sabricetin/Github-Follower) | UIKit app on the GitHub API: search, follower list, favorites |
-| [CryptoCrazy-VIPER](https://github.com/Sabricetin/CryptoCrazy-VIPER) | VIPER architecture on a small, easy-to-follow example |
-| [HeroWidget-SwiftUI](https://github.com/Sabricetin/HeroWidget-SwiftUI) | Home Screen widget with WidgetKit |
-| [ToDo-List-Flutter](https://github.com/Sabricetin/ToDo-List-Flutter) | Flutter with Cubit state management and a local SQLite database |
-
-## Toolbox
-
-- **Mobile:** Swift, SwiftUI, UIKit, Combine, RxSwift, Dart, Flutter
-- **Architecture:** MVVM, VIPER
-- **Backend and services:** Firebase, Supabase, REST APIs, push notifications
-- **Shipping:** GitHub Actions, App Store Connect, Google Play Console, Crashlytics
-
----
-
-🇹🇷 *Türkçe konuşuyorum; iOS ve Flutter pozisyonları için bana LinkedIn'den ulaşabilirsiniz.*
+<h2 align="left">Languages and Tools:</h2>
+<p align="left"> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="60" height="60"/> </a>  <a href="https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apple_objectivec/apple_objectivec-icon.svg" alt="objectivec" width="60" height="60"/><a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="60" height="60"/>  </a>  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="60" height="60"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="60" height="60"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="60" height="60"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="60" height="60"/> </a>   </p>
